@@ -1,0 +1,9 @@
+{
+    "liveServer.settings.port": 5501,
+    "java.project.sourcePaths": [
+        ".",
+        "Graphs",
+        "JavaBasic"
+    ],
+    "java.project.referencedLibraries": []
+}
